@@ -73,16 +73,3 @@ opencode.json
 .DS_Store
 Thumbs.db
 
-# Internal project documentation
-AGENTS.md
-DESIGN_GUIDELINES.md
-IMPLEMENTATION_PLAN.md
-PROJECT_SPEC.md
-TECHNICAL_DECISIONS.md
-
-# Internal research documentation
-docs/FEASIBILITY_RESEARCH.md
-docs/INSTAGRAM_PROVIDER_VALIDATION.md
-docs/PRODUCT_FLOW_AND_PRIVACY.md
-docs/STORY_VIEWER_DEEP_RESEARCH.md
-docs/STORY_VIEWER_FEASIBILITY.md
